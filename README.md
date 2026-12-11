@@ -1,4 +1,4 @@
-# Zapatería · Control de trabajos
+# Zapatería Castro · Control de trabajos
 
 Sistema web (Laravel 13 + SQLite/MySQL) pensado para usarse desde un **celular Android**
 (se instala como app desde Chrome). Reemplaza la libreta de remisiones:
