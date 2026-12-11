@@ -1,0 +1,14 @@
+# Para hosting donde el proyecto queda directamente en public_html:
+# toda petición se envía a la carpeta public/ (allí está el index.php de Laravel).
+# Así .env, la base de datos y el código no se pueden abrir desde el navegador.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteCond %{REQUEST_URI} !^/\.well-known/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Respaldo por si mod_rewrite no está disponible
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
