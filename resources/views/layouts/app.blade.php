@@ -9,7 +9,7 @@
     <link rel="manifest" href="{{ asset('manifest.webmanifest') }}">
     <link rel="icon" href="{{ asset('icons/icon-192.png') }}">
     <link rel="apple-touch-icon" href="{{ asset('icons/icon-192.png') }}">
-    <link rel="stylesheet" href="{{ asset('css/app.css') }}?v=1">
+    <link rel="stylesheet" href="{{ asset('css/app.css') }}?v=3">
 </head>
 <body>
 <header class="top">
@@ -46,7 +46,7 @@
     <a href="{{ route('clientes.index') }}" class="{{ request()->routeIs('clientes.*') ? 'on' : '' }}"><span class="i">👥</span>Clientes</a>
 </nav>
 
-<script src="{{ asset('js/app.js') }}?v=1" defer></script>
+<script src="{{ asset('js/app.js') }}?v=3" defer></script>
 @stack('scripts')
 </body>
 </html>

@@ -1,7 +1,7 @@
 // Service worker mínimo: permite instalar la app en Android y
 // mostrar una página sin conexión. Los datos siempre se piden al servidor.
-const CACHE = 'zapateria-v2';
-const ESTATICOS = ['/css/app.css?v=2', '/js/app.js?v=2', '/icons/icon-192.png', '/offline.html'];
+const CACHE = 'zapateria-v3';
+const ESTATICOS = ['/css/app.css?v=3', '/js/app.js?v=3', '/icons/icon-192.png', '/offline.html'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ESTATICOS)).then(() => self.skipWaiting()));
